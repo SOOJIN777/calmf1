@@ -8,14 +8,14 @@
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&display=swap" rel="stylesheet">
     <style>
         body {
-            font-family: 'Noto Sans KR', sans-serif;
-            background-color: #F8F9FA;
+            font-family: 'Nanum Gothic', sans-serif;
+            background-color: #F7F9F5; /* Lighter green-tinted background */
         }
-        .font-poppins {
-            font-family: 'Poppins', sans-serif;
+        .font-extrabold {
+            font-weight: 800;
         }
         .chart-container {
             position: relative;
@@ -33,7 +33,7 @@
             }
         }
         .gradient-text {
-            background: linear-gradient(90deg, #118AB2, #06D6A0);
+            background: linear-gradient(90deg, #6A994E, #386641);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
@@ -41,29 +41,29 @@
             background-color: white;
             border-radius: 0.75rem;
             padding: 1.5rem;
-            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.04);
             text-align: center;
-            border-left: 5px solid #06D6A0;
+            border-left: 5px solid #6A994E;
         }
         .flow-step {
             background-color: #ffffff;
-            border: 2px solid #118AB2;
-            color: #073B4C;
+            border: 2px solid #386641;
+            color: #2F3E46;
         }
         .flow-arrow {
-            color: #118AB2;
+            color: #386641;
         }
     </style>
 </head>
 <body class="bg-slate-50 text-gray-800">
 
     <!-- 
-        Chosen Color Palette: Energetic & Playful
-        #FF6B6B (Coral Red)
-        #FFD166 (Sunny Yellow)
-        #06D6A0 (Turquoise Green)
-        #118AB2 (Cerulean Blue)
-        #073B4C (Midnight Blue/Dark Text)
+        Chosen Color Palette: Natural Green
+        #A7C957 (Light Green)
+        #6A994E (Medium Green)
+        #386641 (Dark Green)
+        #BC4749 (Muted Red Accent)
+        #2F3E46 (Dark Text)
 
         Narrative Plan:
         1. Hero Section: Introduce Calmf brand concept.
@@ -85,7 +85,7 @@
 
     <header class="text-center py-12 md:py-20 bg-white">
         <div class="container mx-auto px-6">
-            <h1 class="font-poppins font-bold text-5xl md:text-7xl text-gray-800">Calmf.</h1>
+            <h1 class="font-extrabold text-5xl md:text-7xl text-gray-800">Calmf.</h1>
             <p class="mt-4 text-2xl md:text-4xl font-bold gradient-text">내면에서부터 시작되는 건강한 뷰티</p>
             <p class="mt-2 text-lg text-gray-600 max-w-2xl mx-auto">불필요한 것을 덜어내고, 몸과 마음에 건강한 조화와 균형을 찾아가는 시간을 제안합니다.</p>
         </div>
@@ -102,7 +102,7 @@
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 items-center">
                 <div class="kpi-card">
                     <p class="text-lg font-semibold text-gray-700">풍부한 플라보노이드</p>
-                    <p class="font-poppins font-bold text-7xl" style="color: #118AB2;">32x</p>
+                    <p class="font-extrabold text-7xl" style="color: #386641;">32x</p>
                     <p class="text-gray-600 mt-2">완숙 감귤보다 32배 더 많은 플라보노이드가 피부를 건강하게 보호하고 진정시킵니다.</p>
                 </div>
 
@@ -137,9 +137,9 @@
                         <div class="flow-step w-full text-center p-4 rounded-lg font-semibold">1. 카밍 패드로 피부결 정돈</div>
                         <div class="flow-arrow text-4xl font-thin">↓</div>
                         <div class="flow-step w-full text-center p-4 rounded-lg font-semibold">2. 버블 세럼으로 수분 보호막 형성</div>
-                        <div class="mt-6 bg-blue-50 p-4 rounded-lg text-center">
-                            <p class="font-bold text-blue-800">기대 효과</p>
-                            <p class="text-sm text-blue-700">하루 종일 촉촉하고 생기 넘치는 피부 컨디션 유지</p>
+                        <div class="mt-6 bg-green-50 p-4 rounded-lg text-center">
+                            <p class="font-bold text-green-800">기대 효과</p>
+                            <p class="text-sm text-green-700">하루 종일 촉촉하고 생기 넘치는 피부 컨디션 유지</p>
                         </div>
                     </div>
                 </div>
@@ -150,9 +150,9 @@
                         <div class="flow-step w-full text-center p-4 rounded-lg font-semibold">1. 카밍 패드로 3분 집중 진정 팩</div>
                         <div class="flow-arrow text-4xl font-thin">↓</div>
                         <div class="flow-step w-full text-center p-4 rounded-lg font-semibold">2. 버블 세럼을 수면 팩처럼 도톰하게</div>
-                        <div class="mt-6 bg-indigo-50 p-4 rounded-lg text-center">
-                            <p class="font-bold text-indigo-800">기대 효과</p>
-                            <p class="text-sm text-indigo-700">지친 피부에 휴식을 주고 다음 날 아침 건강하게 빛나는 피부</p>
+                        <div class="mt-6 bg-green-50 p-4 rounded-lg text-center">
+                            <p class="font-bold text-green-800">기대 효과</p>
+                            <p class="text-sm text-green-700">지친 피부에 휴식을 주고 다음 날 아침 건강하게 빛나는 피부</p>
                         </div>
                     </div>
                 </div>
@@ -165,22 +165,22 @@
                 <p class="mt-2 text-gray-600 max-w-3xl mx-auto">캄프 데일리 루틴을 통해 당신의 피부가 경험할 긍정적인 효과들입니다.</p>
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-                <div class="kpi-card border-l-blue-500">
+                <div class="kpi-card border-l-[#6A994E]">
                     <p class="text-4xl mb-3">🌿</p>
                     <h4 class="font-bold text-lg text-gray-800">피부 진정 & 트러블 케어</h4>
                     <p class="text-sm text-gray-600 mt-2">민감 피부를 편안하게 진정시키고 외부 자극에 강한 피부 환경을 조성합니다.</p>
                 </div>
-                <div class="kpi-card border-l-cyan-400">
+                <div class="kpi-card border-l-[#6A994E]">
                     <p class="text-4xl mb-3">💧</p>
                     <h4 class="font-bold text-lg text-gray-800">속건조 해결 & 장벽 강화</h4>
                     <p class="text-sm text-gray-600 mt-2">피부 속부터 수분을 채워 건강한 수분 장벽을 만들어줍니다.</p>
                 </div>
-                <div class="kpi-card border-l-yellow-400">
+                <div class="kpi-card border-l-[#6A994E]">
                     <p class="text-4xl mb-3">✨</p>
                     <h4 class="font-bold text-lg text-gray-800">맑고 투명한 피부톤</h4>
                     <p class="text-sm text-gray-600 mt-2">칙칙한 피부를 환하게 밝혀주어 맑고 투명한 피부로 가꾸어줍니다.</p>
                 </div>
-                <div class="kpi-card border-l-red-400">
+                <div class="kpi-card border-l-[#6A994E]">
                     <p class="text-4xl mb-3">🛡️</p>
                     <h4 class="font-bold text-lg text-gray-800">피부 기초 체력 강화</h4>
                     <p class="text-sm text-gray-600 mt-2">환경 변화에도 흔들림 없는 건강한 피부 바탕을 완성합니다.</p>
@@ -190,9 +190,9 @@
 
     </main>
 
-    <footer class="bg-gray-800 text-white py-10">
+    <footer class="bg-gray-800 text-white py-10" style="background-color: #2F3E46;">
         <div class="container mx-auto px-6 text-center">
-            <p class="font-poppins font-bold text-2xl">Calmf.</p>
+            <p class="font-extrabold text-2xl">Calmf.</p>
             <p class="text-sm mt-2">Be Calmftable</p>
             <div class="mt-4 text-xs text-gray-400">
                 <p>서울특별시 종로구 율곡로 53 해영빌딩 604호</p>
@@ -230,12 +230,11 @@
         };
         
         const chartColors = {
-            red: '#FF6B6B',
-            yellow: '#FFD166',
-            green: '#06D6A0',
-            blue: '#118AB2',
-            darkBlue: '#073B4C',
-            gray: '#e5e7eb'
+            lightGreen: '#A7C957',
+            mediumGreen: '#6A994E',
+            darkGreen: '#386641',
+            accent: '#BC4749',
+            darkText: '#2F3E46'
         };
 
         const effectsCtx = document.getElementById('effectsChart').getContext('2d');
@@ -246,7 +245,7 @@
                 datasets: [{
                     label: '풋귤 추출물 효과 (%)',
                     data: [40, 40],
-                    backgroundColor: [chartColors.red, chartColors.blue],
+                    backgroundColor: [chartColors.mediumGreen, chartColors.darkGreen],
                     borderColor: '#ffffff',
                     borderWidth: 4,
                     hoverOffset: 8
@@ -261,7 +260,7 @@
                         position: 'bottom',
                         labels: {
                             font: {
-                                family: "'Noto Sans KR', sans-serif"
+                                family: "'Nanum Gothic', sans-serif"
                             }
                         }
                     },
@@ -270,10 +269,10 @@
                             title: tooltipTitleCallback
                         },
                         bodyFont: {
-                            family: "'Noto Sans KR', sans-serif"
+                            family: "'Nanum Gothic', sans-serif"
                         },
                         titleFont: {
-                            family: "'Noto Sans KR', sans-serif"
+                            family: "'Nanum Gothic', sans-serif"
                         }
                     }
                 }
@@ -291,8 +290,8 @@
                 datasets: [{
                     label: '함량 (ppm)',
                     data: [3100, 20000],
-                    backgroundColor: [chartColors.yellow, chartColors.green],
-                    borderColor: [chartColors.yellow, chartColors.green],
+                    backgroundColor: [chartColors.lightGreen, chartColors.mediumGreen],
+                    borderColor: [chartColors.lightGreen, chartColors.mediumGreen],
                     borderWidth: 1,
                     borderRadius: 5
                 }]
@@ -306,14 +305,14 @@
                         beginAtZero: true,
                         ticks: {
                             font: {
-                                family: "'Noto Sans KR', sans-serif"
+                                family: "'Nanum Gothic', sans-serif"
                             }
                         }
                     },
                     y: {
                         ticks: {
                             font: {
-                                family: "'Noto Sans KR', sans-serif"
+                                family: "'Nanum Gothic', sans-serif"
                             }
                         }
                     }
@@ -327,10 +326,10 @@
                             title: tooltipTitleCallback
                         },
                         bodyFont: {
-                            family: "'Noto Sans KR', sans-serif"
+                            family: "'Nanum Gothic', sans-serif"
                         },
                         titleFont: {
-                            family: "'Noto Sans KR', sans-serif"
+                            family: "'Nanum Gothic', sans-serif"
                         }
                     }
                 }
